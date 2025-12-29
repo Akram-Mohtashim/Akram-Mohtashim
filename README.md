@@ -21,7 +21,7 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
 
 ---
 
-## 🎯 Career Focus (FAANG-Aligned)
+## 🎯 Career Focus
 
 - Data Analyst / Senior Data Analyst  
 - Applied AI Engineer  
@@ -29,7 +29,7 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
 - AI Automation Engineer  
 - LLM / GenAI Practitioner  
 
-**Core Strengths FAANG Looks For:**
+**Core Strengths:**
 - Strong SQL + Python
 - Scalable data thinking
 - Automation mindset
@@ -68,10 +68,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
 
 ## 🚀 Portfolio Projects (AI + Data + Automation)
 
-> These projects are **designed to match FAANG interview expectations**.  
-> Build them step-by-step and pin the best 4–5 repos.
-
----
 
 ### 🔹 1. LLM-Powered Business Insights Generator (FLAGSHIP)
 
@@ -92,9 +88,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
   - 📈 Recommendations (auto-generated)
 - Prompt-engineered for business language
 
-✅ *FAANG Signal:* Applied LLM + business impact
-
----
 
 ### 🔹 2. AI SQL Interview Coach (LLM + Automation)
 
@@ -115,9 +108,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
   - Edge cases
 - Feedback + score
 
-✅ *FAANG Signal:* SQL depth + LLM reasoning
-
----
 
 ### 🔹 3. Automated Operations Anomaly Detector
 
@@ -138,9 +128,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
   - Outliers
 - Auto alerts + summary report
 
-✅ *FAANG Signal:* Data engineering + ML thinking
-
----
 
 ### 🔹 4. GenAI SOP Generator (Real Amazon-style Use Case)
 
@@ -160,9 +147,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
   - Edge cases
 - Versioned documentation
 
-✅ *FAANG Signal:* GenAI + operational scale
-
----
 
 ### 🔹 5. AI Resume ↔ Job Description Matcher
 
@@ -179,9 +163,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
 - Missing skills
 - Improvement suggestions
 
-✅ *FAANG Signal:* NLP + product thinking
-
----
 
 ## 📚 Professional Experience
 
@@ -207,16 +188,6 @@ I am transitioning deeper into **AI, Generative AI, and Large Language Models (L
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Akram-Mohtashim&theme=dark)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Akram-Mohtashim&layout=compact&theme=dark)
 
----
 
-## 🧭 Learning Roadmap (Visible to Recruiters)
-
-- Advanced SQL (Window functions, optimization)
-- LLM internals (RAG, embeddings)
-- AI system design
-- End-to-end AI projects
-- FAANG data case studies
-
----
 
 ⭐ **If you're a recruiter or collaborator — feel free to connect.**
